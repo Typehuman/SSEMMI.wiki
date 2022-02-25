@@ -1,4 +1,4 @@
-# Welcome to the SSEMMI wiki!
+# Welcome to the SSEMMI repo wiki!
 
 ## SSEMMI
 
