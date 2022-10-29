@@ -3,3 +3,22 @@ Welcome to the SSEMMI wiki!
 Recent progress:
 
 * [Community Science & the Acartia data cooperative: session at the 2022 Salish Sea Ecosystem Conference](https://www.youtube.com/watch?v=7JkY_O7f_O8) (YouTube video)
+
+TABLE OF CONTENTS
+Start times for each speaker and section of the panel discussion
+
+[00:00:14](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=14s) Intro by Val Veirs
+
+[00:02:33](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=153s) Panelist introductions
+
+[00:05:22](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=322s) Susan Berta, Orca Network / Langley Whale Center -- “Orca Network’s Whale Sighting Network: benefits of a real-time sighting network empowering community science”
+
+[00:23:39](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=1419s) Scott Veirs, [orcasound.net](https://www.youtube.com/redirect?event=comments&redir_token=QUFFLUhqbjhwSlMyNkNlT0VIal9mRGFlX0RDN1ZOTWJHd3xBQ3Jtc0tsVGN0SVNXcjNBVS1XdW9pZjNfX0tLQnUwdjRjLTY3WEprb2xxTThDT2JheklaWlM5RkFwcllzdktSSll5NFRpdndPMjNqSkdpSGZ2UWxsY2NrOVVLbFVZUm5lamxDSjJCemxRWGlQamlKY1JRR21nNA&q=http%3A%2F%2Forcasound.net%2F&stzid=UgznOxvRMpv6g0l5RMB4AaABAg) -- “Orcasound: open source code to listen live to the Salish Sea and conserve Southern Resident killer whales”
+
+[00:31:07](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=1867s) Maria Baron Palamar, Resolve Conservation -- “Is sound worth a thousand words? How listening to whale vocalizations (and songs) affect people's behavior towards conservation”
+
+[00:41:34](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=2494s) Virgil Zetterlind, [Conserve.io](https://www.youtube.com/redirect?event=comments&redir_token=QUFFLUhqazk3dWpVYjhBN1FxdVE3Nm4yRF9lU3NpV04yUXxBQ3Jtc0tsa1ZBRDJIX3pvMDFXNDJRQUNJY01iOVQ0X05MbGR0dlJMQ1VzbEg5TlpXWEtBUWZnVTJyVWFjNlpwWUxac0VEdEFsbmwzR2RJajlXN3ozaDZGblllS3QzRWdjV0hZQmVUcHIwVXd4TUFYWVpodm5HQQ&q=http%3A%2F%2Fconserve.io%2F&stzid=UgznOxvRMpv6g0l5RMB4AaABAg) -- “Whale Alert: Empowering the Public to Help Whales Through Awareness, Compliance, and Sightings”
+
+[00:51:46](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=3106s) Scott Veirs for Nick Byrne, Peter Ince, and Ali Alaydrus, TypeHuman -- “Acartia.io: a distributed data cooperative for sharing animal location data across the Salish Sea, from orcas to zooplankton”
+
+[01:05:15](https://m.youtube.com/watch?v=7JkY_O7f_O8&t=3915s) Discussion for ~25 minutes
