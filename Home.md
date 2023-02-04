@@ -1,3 +1,8 @@
+NOTE: on 2/4/2023 this wiki was migrated to [https://github.com/salish-sea/acartia/wiki]. Please look there for updated information about the Acartia decentralized data cooperative. [Thanks to this [Github wiki transfer guidance](https://github.com/salish-sea/acartia/wiki)!]
+
+***
+
+
 Welcome to the SSEMMI wiki!
 
 # Recent progress:
